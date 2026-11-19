@@ -112,7 +112,7 @@ func canIBuyBeerHandler(c *gin.Context) {
 	c.IndentedJSON(http.StatusOK, gin.H{"canBuy": canBuy})
 }
 
-func main() {
+var config Config
 
 func main() {
 	readConfig(&config)
