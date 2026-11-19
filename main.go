@@ -114,7 +114,16 @@ func canIBuyBeerHandler(c *gin.Context) {
 
 func main() {
 
-	data.Init() // Initialie   players slice with sample data
+func main() {
+	readConfig(&config)
+	fmt.Printf("%+v", config)
+
+	data.Init(config.Database.File,
+		config.Database.Server,
+		config.Database.Database,
+		config.Database.Username,
+		config.Database.Password,
+		config.Database.Port) // Initialie   players slice with sample data
 
 	r := gin.Default()
 	r.GET("/hej.html", hejHtmlHandler)
