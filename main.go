@@ -93,6 +93,7 @@ func createNewPlayer(c *gin.Context) {
 var config = Config{}
 
 func main() {
+	// test
 	readConfig(&config)
 	fmt.Printf("%+v", config)
 
